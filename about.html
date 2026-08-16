@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>마포 셔츠룸의 골든 타임을 찾아서</title>
+ <meta name="description" content="마포 셔츠룸을 이용할 때 오피스 일정, 인원 구성, 목적에 따라 최적의 시간대를 선택하는 방법을 안내합니다.">
+ <meta name="keywords" content="마포 셔츠룸, 시간대 선택, 이용 가이드, 예약 조건, 마포 업무 공간">
+ <meta name="canonical" content="https://mapo-shirts-note.go-apgujeong-nrb.xyz/">
+ <meta property="og:title" content="마포 셔츠룸의 골든 타임을 찾아서">
+ <meta property="og:description" content="마포 셔츠룸을 이용할 때 오피스 일정, 인원 구성, 목적에 따라 최적의 시간대를 선택하는 방법을 안내합니다.">
+ <meta property="og:type" content="website">
+ <meta property="og:url" content="https://mapo-shirts-note.go-apgujeong-nrb.xyz/about.html">
+ <style>
+ :root {
+ --color-bg: #FAF9F6;
+ --color-text: #2C2C2C;
+ --color-accent: #007AFF;
+ --color-card-bg: #FFFFFF;
+ --color-border: #E5E5EA;
+ --spacing-unit: 8px;
+ --font-family-base: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+ }
+
+ * {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ }
+
+ body {
+ font-family: var(--font-family-base);
+ background-color: var(--color-bg);
+ color: var(--color-text);
+ line-height: 1.6;
+ -webkit-font-smoothing: antialiased;
+ }
+
+ .rcls-container {
+ width: 100%;
+ max-width: 1200px;
+ margin: 0 auto;
+ padding: 0 calc(var(--spacing-unit) * 2);
+ }
+
+ /* Navigation */
+ .rcls-nav {
+ position: sticky;
+ top: 0;
+ background-color: var(--color-bg);
+ border-bottom: 1px solid var(--color-border);
+ z-index: 100;
+ }
+
+ .rcls-nav__inner {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ height: 64px;
+ }
+
+ .rcls-nav__logo {
+ font-weight: 700;
+ font-size: 1.25rem;
+ color: var(--color-text);
+ text-decoration: none;
+ }
+
+ .rcls-nav__links {
+ display: flex;
+ gap: calc(var(--spacing-unit) * 4);
+ }
+
+ .rcls-nav__links a {
+ color: var(--color-text);
+ text-decoration: none;
+ font-size: 0.9375rem;
+ opacity: 0.8;
+ transition: opacity 0.2s ease;
+ }
+
+ .rcls-nav__links a:hover {
+ opacity: 1;
+ }
+
+ .rcls-nav__hamburger {
+ display: none;
+ background: none;
+ border: none;
+ cursor: pointer;
+ padding: var(--spacing-unit);
+ }
+
+ .rcls-nav__hamburger span {
+ display: block;
+ width: 24px;
+ height: 2px;
+ background-color: var(--color-text);
+ margin: 5px 0;
+ transition: all 0.3s ease;
+ }
+
+ /* Hero Section */
+ .rcls-hero {
+ padding: calc(var(--spacing-unit) * 8) 0;
+ }
+
+ .rcls-hero__title {
+ font-size: clamp(2rem, 5vw, 3rem);
+ font-weight: 700;
+ line-height: 1.2;
+ margin-bottom: calc(var(--spacing-unit) * 3);
+ }
+
+ .rcls-hero__subtitle {
+ font-size: 1.25rem;
+ color: #666;
+ max-width: 700px;
+ }
+
+ /* Content Sections */
+ .rcls-section {
+ padding: calc(var(--spacing-unit) * 6) 0;
+ }
+
+ .rcls-section__title {
+ font-size: 1.75rem;
+ font-weight: 600;
+ margin-bottom: calc(var(--spacing-unit) * 4);
+ }
+
+ /* Card Grid */
+ .rcls-card-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+ gap: calc(var(--spacing-unit) * 4);
+ }
+
+ .rcls-card {
+ background-color: var(--color-card-bg);
+ border: 1px solid var(--color-border);
+ border-radius: 12px;
+ padding: calc(var(--spacing-unit) * 4);
+ transition: box-shadow 0.2s ease;
+ }
+
+ .rcls-card:hover {
+ box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+ }
+
+ .rcls-card__title {
+ font-size: 1.25rem;
+ font-weight: 600;
+ margin-bottom: calc(var(--spacing-unit) * 2);
+ }
+
+ .rcls-card__text {
+ color: #555;
+ line-height: 1.5;
+ }
+
+ /* Info Block */
+ .rcls-info-block {
+ background-color: #F8F8F8;
+ border-radius: 12px;
+ padding: calc(var(--spacing-unit) * 5);
+ margin: calc(var(--spacing-unit) * 6) 0;
+ }
+
+ .rcls-info-block__title {
+ font-size: 1.5rem;
+ font-weight: 600;
+ margin-bottom: calc(var(--spacing-unit) * 3);
+ display: flex;
+ align-items: center;
+ gap: calc(var(--spacing-unit) * 2);
+ }
+
+ /* FAQ */
+ .rcls-faq {
+ margin: calc(var(--spacing-unit) * 8) 0;
+ }
+
+ .rcls-faq__item {
+ border-bottom: 1px solid var(--color-border);
+ padding: calc(var(--spacing-unit) * 4) 0;
+ }
+
+ .rcls-faq__question {
+ font-size: 1.125rem;
+ font-weight: 600;
+ margin-bottom: calc(var(--spacing-unit) * 2);
+ cursor: pointer;
+ }
+
+ .rcls-faq__answer {
+ color: #555;
+ line-height: 1.6;
+ }
+
+ /* Footer */
+ .rcls-footer {
+ border-top: 1px solid var(--color-border);
+ padding: calc(var(--spacing-unit) * 6) 0;
+ margin-top: calc(var(--spacing-unit) * 8);
+ text-align: center;
+ color: #888;
+ font-size: 0.875rem;
+ }
+
+ /* Responsive */
+ @media (max-width: 768px) {
+ .rcls-nav__links {
+ display: none;
+ }
+
+ .rcls-nav__hamburger {
+ display: block;
+ }
+
+ .rcls-card-grid {
+ grid-template-columns: 1fr;
+ }
+ }
+ </style>
+ <link rel="canonical" href="https://mapo-shirts-note.go-apgujeong-nrb.xyz/about.html">
+ <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="twitter:card" content="summary">
+</head>
+<body>
+ <nav class="rcls-nav">
+ <div class="rcls-container rcls-nav__inner">
+ <a href="#" class="rcls-nav__logo">셔츠노트 마포</a>
+ <div class="rcls-nav__links">
+ <a href="#">홈</a>
+ <a href="#">이용 안내</a>
+ <a href="#">가격 정보</a>
+ <a href="#">시설 소개</a>
+ <a href="#">고객 지원</a>
+ </div>
+ <button class="rcls-nav__hamburger" aria-label="메뉴 열기">
+ <span></span>
+ <span></span>
+ <span></span>
+ </button>
+ </div>
+ </nav>
+
+ <main>
+      <h1>마포 셔츠룸의 골든 타임을 찾아서</h1>
+      <div class="content">
+        <p>사람들은 흔히 마포라는 지역이 가진 특유의 공기 속에 섞여 들어가는 법을 모른다. 그저 술잔을 부딪치고 소란스러운 밤을 보낸다고 해서, 그 공간이 허락하는 최상의 밀도를 경험했다고 할 수는 없는 노릇이다. 내가 이 사이트를 만든 이유는 단 하나다. 효율적인 시간 분배 따위의 뻔한 이야기가 아니라, 당신이 셔츠룸이라는 폐쇄적인 공간 안에서 가장 농밀한 감각의 순간을 어떻게 점유할 수 있을지를 다루기 위해서다. 그곳의 밤은 결코 등질적이지 않다.</p>
+        <p>입장하는 시간대에 따라 공간이 뿜어내는 분위기는 판이하게 갈린다. 초저녁의 날 선 긴장감과 새벽녘의 흐트러진 공기 사이에는 분명한 온도의 차이가 존재한다. 대다수는 그저 남는 시간에 맞춰 문을 열고 들어가지만, 그것은 마치 명작 영화의 결말부만 보고 서사를 논하는 꼴이다. 나는 마포의 셔츠룸들이 시간의 흐름에 따라 어떻게 위축되고 또 어떻게 팽창하는지를 지켜봐 왔다. 어떤 시간은 차분한 대화에 어울리고, 어떤 시간은 무질서한 해방감을 맛보기에 적합하다.</p>
+        <p>물론 이런 분류가 누군가에게는 지나치게 까다로운 간섭처럼 느껴질지도 모르겠다. 하지만 셔츠룸이라는 선택지는 꽤 큰 비용과 감정적 에너지를 소모하는 곳이다. 아무 때나 들어가서 그저 그런 시간을 보내며 소중한 밤을 낭비하는 일은 이제 그만둬야 하지 않을까. 나는 이 공간에서 각 시간대의 리듬을 분석하고, 그곳에 방문하는 이들이 자신의 기분에 가장 잘 맞는 최적의 타이밍을 찾아낼 수 있도록 돕고자 한다. 그저 데이터를 나열하는 것이 아니라, 내가 직접 체감한 시간의 질감을 가감 없이 풀어낼 생각이다.</p>
+        <p>여기에 적어 내려갈 글들은 단순히 시스템을 설명하는 안내서가 아니다. 오히려 마포라는 지역의 밤을 어떻게 하면 더 우아하게, 혹은 더 퇴폐적으로 소비할 수 있을지에 대한 나의 사적인 평론에 가깝다. 누군가에게는 무의미한 시간대일지 몰라도, 누군가에게는 그 밤을 지배할 결정적인 순간이 될 수도 있으니까. 당신이 이 사이트를 통해 얻어갈 것은 단순한 정보가 아니라, 자신의 취향을 확신하고 그에 걸맞은 시간을 선택할 수 있는 작은 안목이다. 더 이상의 불필요한 시행착오는 생략해도 좋다. 이미 충분히 많은 시간을 잃어버렸으니 말이다.</p>
+      </div>
+    </main>
+
+ <footer class="rcls-footer">
+ <div class="rcls-container">
+ <p>© 2024 셔츠노트 마포. 모든 권리 보유.</p>
+ <p>마포구 월드컵로 123, 4층</p>
+ </div>
+ </footer>
+
+ <script>
+ // 햄버거 메뉴 토글 기능 (간단한 예시)
+ document.querySelector('.rcls-nav__hamburger').addEventListener('click', function() {
+ const navLinks = document.querySelector('.rcls-nav__links');
+ if (navLinks.style.display === 'flex') {
+ navLinks.style.display = 'none';
+ } else {
+ navLinks.style.display = 'flex';
+ // 모바일에서의 스타일링을 위해 추가 클래스 토글
+ navLinks.classList.toggle('rcls-nav__links--mobile');
+ }
+ });
+
+ // FAQ 토글 기능 (예시)
+ document.querySelectorAll('.rcls-faq__question').forEach(function(question) {
+ question.addEventListener('click', function() {
+ const answer = this.nextElementSibling;
+ if (answer.style.display === 'block') {
+ answer.style.display = 'none';
+ } else {
+ answer.style.display = 'block';
+ }
+ });
+ });
+ </script>
+</body>
+</html>

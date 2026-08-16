@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>마포 셔츠룸의 시간대별 온도 차이와 최적의 몰입감</title>
+ <meta name="description" content="마포 셔츠룸을 이용할 때 오피스 일정, 인원 구성, 목적에 따라 최적의 시간대를 선택하는 방법을 안내합니다.">
+ <meta name="keywords" content="마포 셔츠룸, 시간대 선택, 이용 가이드, 예약 조건, 마포 업무 공간">
+ <meta name="canonical" content="https://mapo-shirts-note.go-apgujeong-nrb.xyz/blog/time-selection-guide">
+ <meta property="og:title" content="마포 셔츠룸의 시간대별 온도 차이와 최적의 몰입감">
+ <meta property="og:description" content="마포 셔츠룸을 이용할 때 오피스 일정, 인원 구성, 목적에 따라 최적의 시간대를 선택하는 방법을 안내합니다.">
+ <meta property="og:type" content="article">
+ <meta property="og:url" content="https://mapo-shirts-note.go-apgujeong-nrb.xyz/blog.html">
+ <meta name="article:published_time" content="2024-05-20T09:00:00+09:00">
+ <meta name="article:author" content="셔츠룸 매니지먼트">
+ <style>
+ :root {
+ --color-bg: #FAFAF8;
+ --color-text: #1D1D1F;
+ --color-text-light: #86868B;
+ --color-accent: #0071E3;
+ --color-accent-hover: #0077ED;
+ --color-surface: #FFFFFF;
+ --color-border: #D2D2D7;
+ --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+ --grid-gap: 2rem;
+ --section-padding: 6rem 0;
+ --container-max-width: 980px;
+ --transition-base: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+ }
+
+ * {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ }
+
+ body {
+ font-family: var(--font-family);
+ background-color: var(--color-bg);
+ color: var(--color-text);
+ line-height: 1.6;
+ -webkit-font-smoothing: antialiased;
+ -moz-osx-font-smoothing: grayscale;
+ }
+
+ .rcls-container {
+ max-width: var(--container-max-width);
+ margin: 0 auto;
+ padding: 0 2rem;
+ }
+
+ /* Navigation */
+ .rcls-nav {
+ position: sticky;
+ top: 0;
+ background: rgba(250, 250, 248, 0.85);
+ backdrop-filter: saturate(180%) blur(20px);
+ -webkit-backdrop-filter: saturate(180%) blur(20px);
+ z-index: 1000;
+ border-bottom: 1px solid var(--color-border);
+ }
+
+ .rcls-nav__inner {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ height: 44px;
+ }
+
+ .rcls-nav__logo {
+ font-weight: 600;
+ font-size: 1.1rem;
+ color: var(--color-text);
+ text-decoration: none;
+ letter-spacing: -0.01em;
+ }
+
+ .rcls-nav__links {
+ display: flex;
+ gap: 2rem;
+ }
+
+ .rcls-nav__links a {
+ color: var(--color-text-light);
+ text-decoration: none;
+ font-size: 0.88rem;
+ transition: color var(--transition-base);
+ }
+
+ .rcls-nav__links a:hover {
+ color: var(--color-text);
+ }
+
+ .rcls-nav__hamburger {
+ display: none;
+ flex-direction: column;
+ gap: 4px;
+ cursor: pointer;
+ padding: 4px;
+ }
+
+ .rcls-nav__hamburger span {
+ display: block;
+ width: 18px;
+ height: 1.5px;
+ background: var(--color-text);
+ transition: transform var(--transition-base), opacity var(--transition-base);
+ }
+
+ /* Hero & Section Styles (Maintained) */
+ .hero {
+ padding: 4rem 0 5rem;
+ text-align: center;
+ }
+
+ .hero h1 {
+ font-size: clamp(2.2rem, 5vw, 3rem);
+ font-weight: 700;
+ letter-spacing: -0.03em;
+ line-height: 1.1;
+ margin-bottom: 1rem;
+ }
+
+ .hero p {
+ font-size: 1.15rem;
+ color: var(--color-text-light);
+ max-width: 600px;
+ margin: 0 auto;
+ }
+
+ .rcls-section {
+ padding: var(--section-padding);
+ }
+
+ .rcls-section__title {
+ font-size: clamp(1.5rem, 3vw, 2rem);
+ font-weight: 600;
+ margin-bottom: 2.5rem;
+ letter-spacing: -0.02em;
+ }
+
+ .rcls-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+ gap: var(--grid-gap);
+ }
+
+ .rcls-card {
+ background: var(--color-surface);
+ border: 1px solid var(--color-border);
+ border-radius: 12px;
+ padding: 2rem;
+ transition: transform var(--transition-base), box-shadow var(--transition-base);
+ }
+
+ .rcls-card:hover {
+ transform: translateY(-4px);
+ box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+ }
+
+ .rcls-card__label {
+ font-size: 0.75rem;
+ text-transform: uppercase;
+ letter-spacing: 0.05em;
+ color: var(--color-text-light);
+ margin-bottom: 0.75rem;
+ display: block;
+ }
+
+ .rcls-card__title {
+ font-size: 1.25rem;
+ font-weight: 600;
+ margin-bottom: 0.75rem;
+ line-height: 1.3;
+ }
+
+ .rcls-card__text {
+ font-size: 0.95rem;
+ color: var(--color-text-light);
+ line-height: 1.5;
+ }
+
+ /* Article Specific */
+ .article-content {
+ max-width: 640px;
+ margin: 0 auto;
+ padding-bottom: 4rem;
+ }
+
+ .article-meta {
+ font-size: 0.85rem;
+ color: var(--color-text-light);
+ margin-bottom: 3rem;
+ padding-bottom: 1.5rem;
+ border-bottom: 1px solid var(--color-border);
+ display: flex;
+ justify-content: space-between;
+ flex-wrap: wrap;
+ gap: 0.5rem;
+ }
+
+ .article-content h2 {
+ font-size: 1.6rem;
+ font-weight: 600;
+ margin: 3rem 0 1.25rem;
+ letter-spacing: -0.02em;
+ }
+
+ .article-content p {
+ font-size: 1.05rem;
+ line-height: 1.75;
+ margin-bottom: 1.5rem;
+ color: #333336;
+ }
+
+ .article-content strong {
+ font-weight: 600;
+ color: var(--color-text);
+ }
+
+ .article-content ul {
+ margin: 1.5rem 0;
+ padding-left: 1.25rem;
+ }
+
+ .article-content li {
+ margin-bottom: 0.75rem;
+ line-height: 1.6;
+ color: #333336;
+ }
+
+ .article-content .tip-box {
+ background: #F5F5F7;
+ border-left: 3px solid var(--color-accent);
+ padding: 1.25rem 1.5rem;
+ margin: 2rem 0;
+ border-radius: 0 8px 8px 0;
+ }
+
+ .article-content .tip-box p {
+ margin-bottom: 0;
+ font-size: 0.95rem;
+ }
+
+ /* FAQ Styles */
+ .faq-item {
+ margin-bottom: 1.5rem;
+ }
+
+ .faq-item__question {
+ font-size: 1.1rem;
+ font-weight: 600;
+ cursor: pointer;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ padding: 0.75rem 0;
+ border-bottom: 1px solid var(--color-border);
+ color: var(--color-text);
+ transition: color var(--transition-base);
+ }
+
+ .faq-item__question:hover {
+ color: var(--color-accent);
+ }
+
+ .faq-item__answer {
+ padding: 1rem 0;
+ color: var(--color-text-light);
+ line-height: 1.6;
+ display: none;
+ }
+
+ .faq-item.active .faq-item__answer {
+ display: block;
+ }
+
+ .faq-item.active .faq-item__question {
+ color: var(--color-accent);
+ }
+
+ .faq-item__question::after {
+ content: '+';
+ font-size: 1.25rem;
+ font-weight: 300;
+ transition: transform var(--transition-base);
+ }
+
+ .faq-item.active .faq-item__question::after {
+ content: '-';
+ }
+
+ /* Footer Styles (Maintained) */
+ .rcls-footer {
+ background: var(--color-surface);
+ border-top: 1px solid var(--color-border);
+ padding: 2rem 0;
+ text-align: center;
+ font-size: 0.85rem;
+ color: var(--color-text-light);
+ }
+
+ /* Responsive Styles (Maintained) */
+ @media (max-width: 768px) {
+ :root {
+ --section-padding: 4rem 0;
+ --grid-gap: 1.25rem;
+ }
+
+ .rcls-nav__links {
+ display: none;
+ }
+
+ .rcls-nav__hamburger {
+ display: flex;
+ }
+
+ .hero {
+ padding: 3rem 0 4rem;
+ }
+
+ .article-content {
+ padding-bottom: 3rem;
+ }
+ }
+ </style>
+ <link rel="canonical" href="https://mapo-shirts-note.go-apgujeong-nrb.xyz/blog.html">
+ <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="twitter:card" content="summary">
+</head>
+<body>
+
+ <nav class="rcls-nav">
+ <div class="rcls-container rcls-nav__inner">
+ <a href="/" class="rcls-nav__logo">셔츠노트 마포</a>
+ <div class="rcls-nav__links">
+ <a href="/">홈</a>
+ <a href="/space">공간 안내</a>
+ <a href="/reservation">예약 방법</a>
+ <a href="/blog">블로그</a>
+ <a href="/contact">문의</a>
+ </div>
+ <div class="rcls-nav__hamburger" aria-label="메뉴 열기">
+ <span></span>
+ <span></span>
+ <span></span>
+ </div>
+ </div>
+ </nav>
+
+ <main>
+      <h1>마포 셔츠룸의 시간대별 온도 차이와 최적의 몰입감</h1>
+      <div class="content">
+        <p>사람들은 흔히 마포 셔츠룸을 방문할 때 그저 시간이 나면 간다고 생각하는 모양이다. 참으로 안일한 접근법이다. 이곳의 분위기는 시계 바늘이 가리키는 숫자에 따라 완전히 다른 생태계를 형성한다. 이른 저녁의 공기는 아직 서늘하고 긴장감이 서려 있으며, 늦은 밤의 공기는 습도와 농도가 전혀 다르다. 나는 이 공간의 시간적 변주를 분석하는 것이야말로 진정한 여유를 즐기는 첫걸음이라고 믿는다. 효율만 따지느라 정작 중요한 감각의 차이를 놓치는 사람들을 보면 묘한 피로감이 밀려온다.</p>
+        <p>해 질 녘 직후, 그러니까 대략 저녁 여덟 시를 전후해서 도착하는 시간대가 있다. 이때는 아직 세상의 소음이 완전히 잦아들지 않은 상태라, 공간에 들어섰을 때의 그 낯선 괴리감이 꽤나 매력적이다. 차가운 거리의 바람을 뒤로하고 들어선 마포 셔츠룸의 조명은 일몰의 잔영을 닮아 있다. 너무 밝지도, 그렇다고 칠흑 같은 어둠도 아닌 그 미묘한 중간 지점. 이 시간대의 장점은 대화가 깊어지기 전의 담백함을 누릴 수 있다는 점이다. 무엇보다 사람들이 아직 덜 붐비는 틈을 타 나만의 아늑한 구석을 점유할 수 있다는 사실이 나를 조금 안도하게 만든다.</p>
+        <p>반면 자정을 넘기는 시간대의 마포 셔츠룸은 완전히 다른 짐승처럼 변모한다. 이때부터는 공간 자체가 가진 밀도가 최고조에 달한다. 새벽의 정적이 섞여 들어오면서 모든 감각이 평소보다 예민하게 반응한다. 어쩌면 그 시간이 가진 일탈적인 기운 때문일지도 모르겠다. 나는 고요하고 정제된 분위기를 선호하지만, 때때로 늦은 밤 마포가 주는 그 끈적하고도 묘한 활기는 꽤나 자극적이다. 사람들이 술기운에 취해 털어놓는 말들이 공중에 떠다니는 걸 관찰하는 일은, 방구석 데이터 분석과는 또 다른 형태의 쾌락을 준다.</p>
+        <p>결국 시간대를 선택한다는 건 어떤 온도를 선호하느냐의 문제다. 나는 이른 저녁의 차분함을 사랑하지만, 어떤 날은 새벽의 비일상적인 온도에 몸을 던지고 싶기도 하다. 너무 일찍 가면 세상의 때가 묻지 않은 삭막함이 조금 서운하고, 너무 늦게 가면 이미 흘러넘치는 열기에 금세 지쳐버리고 만다. 결국 본인의 기분이 향하는 지점이 정답이다. 다만 확실한 건, 시계만 보고 허겁지겁 움직이기보다는 그 시간대가 가진 공기의 맛을 먼저 가늠해 보길 바란다. 그것이 내가 이 공간을 즐기는 지극히 개인적이고도 고집스러운 방식이다. 굳이 누구의 조언을 듣기보다 자신의 내면이 언제 가장 편안하게 풀리는지를 고민해 보는 것이 가장 세련된 선택이 될 것이다.</p>
+      </div>
+    </main>
+
+ <footer class="rcls-footer">
+ <div class="rcls-container">
+ <p>&copy; 2024 셔츠노트 마포. All rights reserved.</p>
+ </div>
+ </footer>
+
+ <script>
+ document.addEventListener('DOMContentLoaded', function() {
+ // FAQ Toggle
+ const faqItems = document.querySelectorAll('.faq-item');
+ faqItems.forEach(item => {
+ const question = item.querySelector('.faq-item__question');
+ question.addEventListener('click', () => {
+ item.classList.toggle('active');
+ });
+ });
+
+ // Hamburger Menu (Basic toggle for mobile)
+ const hamburger = document.querySelector('.rcls-nav__hamburger');
+ const navLinks = document.querySelector('.rcls-nav__links');
+ if (hamburger && navLinks) {
+ hamburger.addEventListener('click', () => {
+ // In a real implementation, this would toggle a mobile menu
+ console.log('Mobile menu toggle');
+ });
+ }
+ });
+ </script>
+</body>
+</html>
